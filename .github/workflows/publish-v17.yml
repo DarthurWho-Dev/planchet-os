@@ -1,0 +1,35 @@
+name: Publish Planchet OS v17
+on:
+  push:
+    paths: ['publish-v17/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v17 --pattern v17-part2.bin
+          cat publish-v17/chunk-*.b64 | base64 -d > planchet-payload-v17-arcade.tar.gz
+          cat v17-part2.bin >> planchet-payload-v17-arcade.tar.gz
+          echo "4c0f4115c3483cf59226f643d8fe288dca22abeefd7610305c3c18b4845a2a23  planchet-payload-v17-arcade.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v17-arcade.tar.gz)" = "166758626"
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v17 planchet-payload-v17-arcade.tar.gz --clobber
+          gh release delete-asset v17 v17-part2.bin --yes
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":17,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v17/planchet-payload-v17-arcade.tar.gz","sha256":"4c0f4115c3483cf59226f643d8fe288dca22abeefd7610305c3c18b4845a2a23"}' > manifest.json
+          git rm -r publish-v17 .github/workflows/publish-v17.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v17 manifest"
+          git push
