@@ -1,0 +1,34 @@
+name: Publish Planchet OS v20
+on:
+  push:
+    paths: ['publish-v20/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v20 --pattern 'v20-part*'
+          cat v20-part00 v20-part01 v20-part02 v20-part03 > planchet-payload-v20-fix.tar.gz
+          echo "d5dd2bf9d179a973f5f70da558bf1a2774f5d985b4025937d556c311f25a536d  planchet-payload-v20-fix.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v20-fix.tar.gz)" = "167239583"
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v20 planchet-payload-v20-fix.tar.gz --clobber
+          for a in v20-part00 v20-part01 v20-part02 v20-part03; do gh release delete-asset v20 "$a" --yes; done
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":20,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v20/planchet-payload-v20-fix.tar.gz","sha256":"d5dd2bf9d179a973f5f70da558bf1a2774f5d985b4025937d556c311f25a536d"}' > manifest.json
+          git rm -r publish-v20 .github/workflows/publish-v20.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v20 manifest"
+          git push
