@@ -1,0 +1,37 @@
+name: Publish Planchet OS v28
+on:
+  push:
+    paths: ['publish-v28/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v28 --pattern 'v28-part*'
+          gh release download v28 --pattern 'wpe-part*'
+          cat v28-part00 v28-part01 v28-part02 v28-part03 v28-part04 > planchet-payload-v28-bios-webpusoy.tar.gz
+          echo "5ee5fd3ed3a15b316e9b3b2d59593d520fc3b978228ab8c636dc481bbf123714  planchet-payload-v28-bios-webpusoy.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v28-bios-webpusoy.tar.gz)" = "194102599"
+          cat wpe-part00 wpe-part01 wpe-part02 > wpe-runtime.tar.gz
+          echo "d76d1b094f3cb101f4da87fe0495ef3ed93aeb67a4f32695d12d0b651318095f  wpe-runtime.tar.gz" | sha256sum -c -
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload v28 planchet-payload-v28-bios-webpusoy.tar.gz wpe-runtime.tar.gz --clobber
+          for a in v28-part00 v28-part01 v28-part02 v28-part03 v28-part04 wpe-part00 wpe-part01 wpe-part02; do gh release delete-asset v28 "$a" --yes; done
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":28,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v28/planchet-payload-v28-bios-webpusoy.tar.gz","sha256":"5ee5fd3ed3a15b316e9b3b2d59593d520fc3b978228ab8c636dc481bbf123714"}' > manifest.json
+          git rm -r publish-v28 .github/workflows/publish-v28.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v28 manifest"
+          git push
