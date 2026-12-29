@@ -1,0 +1,32 @@
+name: Publish Planchet OS v34
+on:
+  push:
+    paths:
+      - publish-v34/READY
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v34 --pattern 'v34-part*'
+          cat v34-part00 v34-part01 v34-part02 v34-part03 v34-part04 > planchet-payload-v34-policenauts-real-bios-fixed-v2.tar.gz
+          test "$(stat -c%s planchet-payload-v34-policenauts-real-bios-fixed-v2.tar.gz)" = "231898453"
+          echo "f74a39b4c895c4c5b50f5f1b33b435cc439711f0a1452de0f19da30e7936f71f  planchet-payload-v34-policenauts-real-bios-fixed-v2.tar.gz" | sha256sum -c -
+          gh release upload v34 planchet-payload-v34-policenauts-real-bios-fixed-v2.tar.gz --clobber
+          gh release delete-asset v34 v34-part00 --yes
+          gh release delete-asset v34 v34-part01 --yes
+          gh release delete-asset v34 v34-part02 --yes
+          gh release delete-asset v34 v34-part03 --yes
+          gh release delete-asset v34 v34-part04 --yes
+          printf '%s\n' '{"version":34,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v34/planchet-payload-v34-policenauts-real-bios-fixed-v2.tar.gz","sha256":"f74a39b4c895c4c5b50f5f1b33b435cc439711f0a1452de0f19da30e7936f71f"}' > manifest.json
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git rm -r publish-v34 .github/workflows/publish-v34.yml
+          git add manifest.json
+          git commit -m 'Publish Planchet OS v34'
+          git push
