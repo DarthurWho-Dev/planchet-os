@@ -1,0 +1,35 @@
+name: Publish Planchet OS v46
+on:
+  push:
+    paths: ['publish-v46/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        run: |
+          base64 -d publish-v46/payload.b64 > planchet-payload-v46-ota-delta.tar.gz
+          echo "9080fc850df741746b81e826ee4f146b2bab92d023255a3c6f27c044654de8af  planchet-payload-v46-ota-delta.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v46-ota-delta.tar.gz)" = "1365008"
+          tar -tzf planchet-payload-v46-ota-delta.tar.gz | grep -qx './game/rules.py'
+          tar -tzf planchet-payload-v46-ota-delta.tar.gz | grep -qx './game/fonts/DejaVuSans.ttf'
+          tar -tzf planchet-payload-v46-ota-delta.tar.gz | grep -qx './crash_hold.py'
+          tar -tzf planchet-payload-v46-ota-delta.tar.gz | grep -qx './MANIFEST-v46.sha256'
+          test "$(tar -xzOf planchet-payload-v46-ota-delta.tar.gz ./VERSION | tr -d ' \r\n')" = "46"
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v46 planchet-payload-v46-ota-delta.tar.gz --title "Planchet OS v46 — OTA delta, pre-menu comms + crash hold" --notes "OTA delta over v42-v45: five game modules, fonts/configs, comms bootstrap from wifi.txt started pre-menu/pre-update with login-url FAT mirror, menu crash traceback to planchet-crash.log + bounded hold screen instead of silent ScummVM fallthrough, updater waits IP+route/DNS with cache-bust/retry and background late-IP retry. Copy-over payload: saves, ROMs, comms state preserved." || gh release upload v46 planchet-payload-v46-ota-delta.tar.gz --clobber
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":46,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v46/planchet-payload-v46-ota-delta.tar.gz","sha256":"9080fc850df741746b81e826ee4f146b2bab92d023255a3c6f27c044654de8af"}' > manifest.json
+          git rm -r publish-v46 .github/workflows/publish-v46.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v46 manifest"
+          git push
