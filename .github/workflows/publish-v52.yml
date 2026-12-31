@@ -1,0 +1,32 @@
+name: Publish Planchet OS v52
+on:
+  push:
+    paths: ['publish-v52/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        run: |
+          base64 -d publish-v52/payload.b64 > planchet-payload-v52-ota-delta.tar.gz
+          echo "e260993fc09e1630f5c1234f8eb8fdc857734205fcf242bbc6087b966d0cfc58  planchet-payload-v52-ota-delta.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v52-ota-delta.tar.gz)" = "1727582"
+          tar -tzf planchet-payload-v52-ota-delta.tar.gz | grep -qx './run.sh'
+          test "$(tar -xzOf planchet-payload-v52-ota-delta.tar.gz ./VERSION | tr -d ' \r\n')" = "52"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v52 planchet-payload-v52-ota-delta.tar.gz --title "Planchet OS v52" --notes "Lockout fixes." || gh release upload v52 planchet-payload-v52-ota-delta.tar.gz --clobber
+      - name: Manifest
+        run: |
+          printf '%s' '{"version":52,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v52/planchet-payload-v52-ota-delta.tar.gz","sha256":"e260993fc09e1630f5c1234f8eb8fdc857734205fcf242bbc6087b966d0cfc58"}' > manifest.json
+          git rm -r publish-v52 .github/workflows/publish-v52.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v52 manifest"
+          git push
