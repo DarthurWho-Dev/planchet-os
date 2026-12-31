@@ -1,0 +1,36 @@
+name: Publish Planchet OS v50
+on:
+  push:
+    paths: ['publish-v50/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        run: |
+          base64 -d publish-v50/payload.b64 > planchet-payload-v50-ota-delta.tar.gz
+          echo "0e8d54f2db049c0cd9fe48a0b91367b95d81aaf2ddb67b36952862ac6cf149e7  planchet-payload-v50-ota-delta.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v50-ota-delta.tar.gz)" = "1723136"
+          tar -tzf planchet-payload-v50-ota-delta.tar.gz | grep -qx './compat.py'
+          tar -tzf planchet-payload-v50-ota-delta.tar.gz | grep -qx './recovery_supervisor.py'
+          tar -tzf planchet-payload-v50-ota-delta.tar.gz | grep -qx './capability_probe.py'
+          tar -tzf planchet-payload-v50-ota-delta.tar.gz | grep -qx './bin/busybox'
+          tar -tzf planchet-payload-v50-ota-delta.tar.gz | grep -qx './game/rules.py'
+          test "$(tar -xzOf planchet-payload-v50-ota-delta.tar.gz ./VERSION | tr -d ' \r\n')" = "50"
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v50 planchet-payload-v50-ota-delta.tar.gz --title "Planchet OS v50 — 8765 collision fix, honest serve" --notes "Recovery 8766, unified env, whoami identity probe, honest Serve OK, recovery bind-first, preserves comms/wifi state, A/B rollback, capability probe." || gh release upload v50 planchet-payload-v50-ota-delta.tar.gz --clobber
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":50,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v50/planchet-payload-v50-ota-delta.tar.gz","sha256":"0e8d54f2db049c0cd9fe48a0b91367b95d81aaf2ddb67b36952862ac6cf149e7"}' > manifest.json
+          git rm -r publish-v50 .github/workflows/publish-v50.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v50 manifest"
+          git push
