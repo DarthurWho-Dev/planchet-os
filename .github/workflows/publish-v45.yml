@@ -1,0 +1,34 @@
+name: Publish Planchet OS v45
+on:
+  push:
+    paths: ['publish-v45/READY']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify
+        run: |
+          base64 -d publish-v45/payload.b64 > planchet-payload-v45-ota-delta.tar.gz
+          echo "3365d31b144639d0703d6f119f9250fb635b123693a6c56ecfffda3a161552ac  planchet-payload-v45-ota-delta.tar.gz" | sha256sum -c -
+          test "$(stat -c%s planchet-payload-v45-ota-delta.tar.gz)" = "1363131"
+          tar -tzf planchet-payload-v45-ota-delta.tar.gz | grep -qx './game/rules.py'
+          tar -tzf planchet-payload-v45-ota-delta.tar.gz | grep -qx './game/fonts/DejaVuSans.ttf'
+          tar -tzf planchet-payload-v45-ota-delta.tar.gz | grep -qx './MANIFEST-v45.sha256'
+          test "$(tar -xzOf planchet-payload-v45-ota-delta.tar.gz ./VERSION | tr -d ' \r\n')" = "45"
+      - name: Release final asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v45 planchet-payload-v45-ota-delta.tar.gz --title "Planchet OS v45 — OTA delta, updater hardening" --notes "OTA delta over v42/v43/v44: five game modules, game/fonts + launch configs missing on fresh install, comms bootstrap from wifi.txt, login-url mirror to FAT, wait-for-IP 180s updater with manifest cache-bust/retry and background late-IP retry, game crash traceback to planchet-status.txt. Copy-over payload: saves, ROMs, comms state preserved." || gh release upload v45 planchet-payload-v45-ota-delta.tar.gz --clobber
+      - name: Manifest and cleanup
+        run: |
+          printf '%s' '{"version":45,"url":"https://github.com/DarthurWho-Dev/planchet-os/releases/download/v45/planchet-payload-v45-ota-delta.tar.gz","sha256":"3365d31b144639d0703d6f119f9250fb635b123693a6c56ecfffda3a161552ac"}' > manifest.json
+          git rm -r publish-v45 .github/workflows/publish-v45.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "Publish Planchet OS v45 manifest"
+          git push
