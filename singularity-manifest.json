@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet27",
+ "apk_url": "https://is.gd/planchet27b",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T23:16Z-v27-ssl-sni-fix",
+ "cache_bust": "2027-01-01T23:31Z-v27-hosting-fix",
  "content": [
   {
    "bytes": 265,
@@ -66,7 +66,7 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v27 SSL trust-anchor fix: SNI hostname restored on Conscrypt socket (wrapping factory on Android 5.1 could lose SNI, CDN edge presented default/incomplete chain, intermittent trust anchor not found on v25 sync); bundled CA set kept (120 roots, sandbox CA removed); manifest fetch retries once then falls back to jsDelivr and github.com mirrors on different cert chains. All v26 functions preserved (warm Aria phrase bank). APK hosted on Google Drive anyone-with-link via is.gd/planchet27, download hash verified.",
+ "notes": "v27 hosting fix: Drive internal error replaced with Muse storage via is.gd/planchet27b",
  "package": "com.planchet.singularity",
  "versionCode": 29,
  "versionName": "27.0"
