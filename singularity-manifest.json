@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet10",
+ "apk_url": "https://is.gd/planchet11",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v10 relay upload-back via agentique.town inbox (ntfy blocked VM-side) + brushed-metal frost LCARS-plus bitmap buttons, no pill neon. Sync > Download Update clicks.",
+ "notes": "v11 LCARS Iron & Ice: black elbow panels, orange/blue/pink/tan pill panel-select, condensed type, ticking numeric codes, animated tactical scan sweep Jupiter viewport, filling bars, transitions; key functions on brushed-metal frost buttons, panel function map. Relay upload retained.",
  "package": "com.planchet.singularity",
- "versionCode": 12,
- "versionName": "10.0"
+ "versionCode": 13,
+ "versionName": "11.0"
 }
