@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet11",
+ "apk_url": "https://is.gd/planchet12b",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v11 LCARS Iron & Ice: black elbow panels, orange/blue/pink/tan pill panel-select, condensed type, ticking numeric codes, animated tactical scan sweep Jupiter viewport, filling bars, transitions; key functions on brushed-metal frost buttons, panel function map. Relay upload retained.",
+ "notes": "v12 full LCARS switch-over, metal brushed buttons removed. Menu: CONN home+APPS submenu, HOLODECK arcade/player/pirates/content, ENGINEERING systems/battery/scan, COMMS sync. Animated tactical scan panels+bars in submenus, ticking codes, transitions. Relay upload retained.",
  "package": "com.planchet.singularity",
- "versionCode": 13,
- "versionName": "11.0"
+ "versionCode": 14,
+ "versionName": "12.0"
 }
