@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet20",
+ "apk_url": "https://is.gd/planchet21",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:02Z-v20",
+ "cache_bust": "2027-01-01T22:08Z-v21",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v20 PLANCHET TRICORDER layout fit 1920x1200: header/subnav segments no longer overflow right (min-width zero, single-line, smaller text), Sync card compact with SAVE/SYNC NOW/DOWNLOAD UPDATE full-height 112px weighted buttons not cut off, dense panel/grid/WebView heights reduced so screens fit without squeezing. All v19 functions preserved.",
+ "notes": "v21 PLANCHET TRICORDER camera/voice/star chart on v20 layout: HOLODECK CAMERA full-screen LCARS camera (front selfie, switch, zoom, exposure, flash, mirror, timer), custom backgrounds (Callisto cockpit/arcade/LCARS panels/starfield/picked image) in FRAME/INSET/CHROMA KEY modes, filters Normal/Mono/Sepia/Vivid/Ice/Sunset/Negative, saves Pictures/PlanchetTricorder; voice recorder mic WAV with level meter + playback Music/PlanchetTricorder; STAR CHART GPS + gyro/compass pointing, Sun/Moon/planets + 62 bright stars identified at reticle. All v20 functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 22,
- "versionName": "20.0"
+ "versionCode": 23,
+ "versionName": "21.0"
 }
