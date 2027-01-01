@@ -1,0 +1,18 @@
+{
+ "apk_url": "https://is.gd/planchet4",
+ "app": "Planchet Singularity",
+ "content": [
+  {
+   "bytes": 265,
+   "name": "planchet-welcome-v1.txt",
+   "sha256": "4a2e17f9044ee85fa455e3e3cd92d8249fdd3e1d0e8c04dc85be5b0fadea870b",
+   "title": "Welcome \u2014 content sync test",
+   "type": "text",
+   "url": "https://muse.ai/files/1338003529405033/1473847274735216/iatj5rqshx0keopst4zbazdy/planchet-welcome-v1.txt"
+  }
+ ],
+ "notes": "Mutable manifest: future updates edit this file only. Sync > Download Update clicks.",
+ "package": "com.planchet.singularity",
+ "versionCode": 6,
+ "versionName": "4.0"
+}
