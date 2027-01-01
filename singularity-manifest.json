@@ -1,6 +1,7 @@
 {
  "apk_url": "https://is.gd/planchet18b",
  "app": "Planchet Tricorder",
+ "cache_bust": "2027-01-01T21:46Z-v18-republish",
  "content": [
   {
    "bytes": 265,
@@ -65,7 +66,7 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v18 PLANCHET TRICORDER LCARS touch: max 4 large segments per column (3 Bluetooth/Comms), dead decorative pills removed, subnav self-duplicates removed, larger rows/apps/arcade, SET DEFAULT LAUNCHER (HOME settings) in Conn. Bluetooth centre readout: paired/scan names, 8BITDO NES30 PRO sorted first, bond/link/type/class/address diagnosis, HID gamepad connect, pairing instructions plain.",
+ "notes": "v18 PLANCHET TRICORDER LCARS touch: max 4 large segments per column (3 Bluetooth/Comms), dead decorative pills removed, subnav self-duplicates removed, larger rows/apps/arcade, SET DEFAULT LAUNCHER (HOME settings) in Conn. Bluetooth centre readout: paired/scan names, 8BITDO NES30 PRO sorted first, bond/link/type/class/address diagnosis, HID gamepad connect, pairing instructions plain. Cache-bust republish 2027-01-01: device Sync saw cached v17/code19; raw now v18/code20.",
  "package": "com.planchet.singularity",
  "versionCode": 20,
  "versionName": "18.0"
