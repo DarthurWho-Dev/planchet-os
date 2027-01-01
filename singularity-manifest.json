@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet23",
+ "apk_url": "https://muse.ai/files/1338003529405033/1169006415736078/34wi1i6jkg22iva45ay36eqo/planchet-singularity-v24.apk",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:27Z-v23",
+ "cache_bust": "2027-01-01T22:31Z-v24",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v23 PLANCHET TRICORDER full-screen fix: panels fill remaining screen height (was fixed 500px middle band), segment geometry proportional so 4th segment no longer cut off, supports-screens anyDensity, arcade/apps/pirates/battery/sync fill height, DOWNLOAD UPDATE always bright orange and pressable (was disabled dark-grey/black invisible), SYNC NOW bright green 140px, disabled segments pale readable. All v22 functions preserved.",
+ "notes": "v24 Aria Claire tweak: pre-rendered Aria voice test (Computer, voice test) pitch/EQ/tempo shaped toward Claire Zau cadence centre ~160Hz, script mixes monsieur and mon capitaine; live TTS pitch 0.92 rate 1.12 with monsieur/mon capitaine rotation in answers. All v23 full-screen functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 25,
- "versionName": "23.0"
+ "versionCode": 26,
+ "versionName": "24.0"
 }
