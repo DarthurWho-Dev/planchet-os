@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet14",
+ "apk_url": "https://is.gd/planchet15",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v14 LCARS unique panels: Conn helm course plot, Holodeck grid/arch, Engineering warp-core diagnostic, Comms subspace waveform/spectrum. No identical submenus, no blob scan placeholder.",
+ "notes": "v15 LCARS Bluetooth manager in Comms/Engineering: on/off, scan with names/signal, paired devices, pair/connect/disconnect (A2DP/Headset), Android settings fallback. Unique proximity panel.",
  "package": "com.planchet.singularity",
- "versionCode": 16,
- "versionName": "14.0"
+ "versionCode": 17,
+ "versionName": "15.0"
 }
