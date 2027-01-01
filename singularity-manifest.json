@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet12b",
+ "apk_url": "https://is.gd/planchet13",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v12 full LCARS switch-over, metal brushed buttons removed. Menu: CONN home+APPS submenu, HOLODECK arcade/player/pirates/content, ENGINEERING systems/battery/scan, COMMS sync. Animated tactical scan panels+bars in submenus, ticking codes, transitions. Relay upload retained.",
+ "notes": "v13 LCARS fan-panel density: interlocking elbows, warp-core diagnostic, pill grid led by big numbers, numeric cascades, segmented header/footer bars, gold/blue/tan classic palette, animated. Conn/Holodeck/Engineering/Comms retained, no metal buttons.",
  "package": "com.planchet.singularity",
- "versionCode": 14,
- "versionName": "12.0"
+ "versionCode": 15,
+ "versionName": "13.0"
 }
