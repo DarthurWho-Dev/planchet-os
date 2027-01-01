@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet15",
+ "apk_url": "https://is.gd/planchet16",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v15 LCARS Bluetooth manager in Comms/Engineering: on/off, scan with names/signal, paired devices, pair/connect/disconnect (A2DP/Headset), Android settings fallback. Unique proximity panel.",
+ "notes": "v16 LCARS integrated functional menu: panel segments are the buttons (Conn/Holodeck/Engineering/Comms/Bluetooth), no scroll, submenus from segments, immersive full screen, other stuff opens full screen like Android.",
  "package": "com.planchet.singularity",
- "versionCode": 17,
- "versionName": "15.0"
+ "versionCode": 18,
+ "versionName": "16.0"
 }
