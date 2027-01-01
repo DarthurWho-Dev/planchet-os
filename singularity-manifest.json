@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet5",
+ "apk_url": "https://is.gd/planchet6",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -11,8 +11,8 @@
    "url": "https://muse.ai/files/1338003529405033/1473847274735216/iatj5rqshx0keopst4zbazdy/planchet-welcome-v1.txt"
   }
  ],
- "notes": "v5 bundles modern CA roots (Android 5.1 TLS fix). Mutable manifest: future updates edit this file only. Sync > Download Update clicks.",
+ "notes": "v6 Iron & Ice Callisto cockpit UI. Mutable manifest: Sync > Download Update clicks, no typing.",
  "package": "com.planchet.singularity",
- "versionCode": 7,
- "versionName": "5.0"
+ "versionCode": 8,
+ "versionName": "6.0"
 }
