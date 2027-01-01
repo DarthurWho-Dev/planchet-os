@@ -1,7 +1,7 @@
 {
- "apk_url": "https://muse.ai/files/1338003529405033/2250281095885184/vzwis4fikvmdvurp7pm2y6p6/planchet-singularity-v26.apk",
+ "apk_url": "https://is.gd/planchet26b",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:43Z-v26",
+ "cache_bust": "2027-01-01T22:51Z-v26-republish-syncfix",
  "content": [
   {
    "bytes": 265,
@@ -66,7 +66,7 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v26 warm Aria phrase bank replaces tinny live TTS: 177 pre-rendered Aria clips (speed 112, pitch -1.2st, lean-low EQ, compression) in assets/voice cover holodeck/arch, working, camera, star chart, all panel-ready replies, unable, help, wake, battery percent spliced 0-100 with charging status, time spliced, status report, sync update/download replies; monsieur/mon capitaine rotation preserved. Live system TTS only fallback for unrecorded text. Voice test sample retained. All v25 functions preserved.",
+ "notes": "v26 warm Aria phrase bank replaces tinny live TTS: 177 pre-rendered Aria clips (speed 112, pitch -1.2st, lean-low EQ, compression) in assets/voice cover holodeck/arch, working, camera, star chart, all panel-ready replies, unable, help, wake, battery percent spliced 0-100 with charging status, time spliced, status report, sync update/download replies; monsieur/mon capitaine rotation preserved. Live system TTS only fallback for unrecorded text. Voice test sample retained. All v25 functions preserved. Republished after sync-failed report: fresh APK upload + is.gd shortlink, manifest cache-bust.",
  "package": "com.planchet.singularity",
  "versionCode": 28,
  "versionName": "26.0"
