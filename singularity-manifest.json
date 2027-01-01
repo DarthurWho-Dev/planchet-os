@@ -1,7 +1,7 @@
 {
- "apk_url": "https://muse.ai/files/1338003529405033/1169006415736078/34wi1i6jkg22iva45ay36eqo/planchet-singularity-v24.apk",
+ "apk_url": "https://muse.ai/files/1338003529405033/2115002855822252/jkyhasxildbcw320wuf8dmw4/planchet-singularity-v25.apk",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:31Z-v24",
+ "cache_bust": "2027-01-01T22:34Z-v25",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v24 Aria Claire tweak: pre-rendered Aria voice test (Computer, voice test) pitch/EQ/tempo shaped toward Claire Zau cadence centre ~160Hz, script mixes monsieur and mon capitaine; live TTS pitch 0.92 rate 1.12 with monsieur/mon capitaine rotation in answers. All v23 full-screen functions preserved.",
+ "notes": "v25 original Aria pretty voice (not Zau tweak): pre-rendered voice test mixes monsieur and mon capitaine; live TTS pitch 0.93 rate 1.12 with monsieur/mon capitaine rotation. SAVE/SYNC NOW/DOWNLOAD UPDATE are plain solid bright buttons (gold/green/orange, white border, black bold 30sp, 148px) - no dark/disabled state. All v23/v24 functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 26,
- "versionName": "24.0"
+ "versionCode": 27,
+ "versionName": "25.0"
 }
