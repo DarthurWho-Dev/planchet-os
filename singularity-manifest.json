@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet7",
+ "apk_url": "https://is.gd/planchet8",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v7 Iron & Ice ARCADE tab: branched systems menu, Jupiter viewport, emulator launch. Sync > Download Update clicks, no typing.",
+ "notes": "v8 Iron & Ice ARCADE own tab + device scan: installed emulators, ROM folders counts/systems. Sync > Download Update clicks.",
  "package": "com.planchet.singularity",
- "versionCode": 9,
- "versionName": "7.0"
+ "versionCode": 10,
+ "versionName": "8.0"
 }
