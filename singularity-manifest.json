@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet19",
+ "apk_url": "https://is.gd/planchet20",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T21:52Z-v19",
+ "cache_bust": "2027-01-01T22:02Z-v20",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v19 PLANCHET TRICORDER Apps fix: installed apps show real icon + name + package inside LCARS segments (v18 cells were text-only, no icons loaded, labels not showing), tap segment launches app full-screen, deduped launchable list with installed-package fallback, count/page readout. All v18 LCARS/Bluetooth/launcher functions preserved.",
+ "notes": "v20 PLANCHET TRICORDER layout fit 1920x1200: header/subnav segments no longer overflow right (min-width zero, single-line, smaller text), Sync card compact with SAVE/SYNC NOW/DOWNLOAD UPDATE full-height 112px weighted buttons not cut off, dense panel/grid/WebView heights reduced so screens fit without squeezing. All v19 functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 21,
- "versionName": "19.0"
+ "versionCode": 22,
+ "versionName": "20.0"
 }
