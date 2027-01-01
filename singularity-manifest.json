@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet6",
+ "apk_url": "https://is.gd/planchet7",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -11,8 +11,62 @@
    "url": "https://muse.ai/files/1338003529405033/1473847274735216/iatj5rqshx0keopst4zbazdy/planchet-welcome-v1.txt"
   }
  ],
- "notes": "v6 Iron & Ice Callisto cockpit UI. Mutable manifest: Sync > Download Update clicks, no typing.",
+ "games": [
+  {
+   "system": "Saturn",
+   "title": "Panzer Dragoon Saga"
+  },
+  {
+   "system": "Saturn",
+   "title": "Shining Force III"
+  },
+  {
+   "system": "Saturn",
+   "title": "Policenauts"
+  },
+  {
+   "system": "Dreamcast",
+   "title": "Capcom vs SNK 2"
+  },
+  {
+   "system": "Dreamcast",
+   "title": "Mark of the Wolves"
+  },
+  {
+   "system": "Arcade",
+   "title": "RoboCop"
+  },
+  {
+   "system": "Arcade",
+   "title": "RoboCop 2"
+  },
+  {
+   "system": "Arcade",
+   "title": "NHL Open Ice"
+  },
+  {
+   "system": "SNES",
+   "title": "Chrono Trigger"
+  },
+  {
+   "system": "Planchet Games",
+   "title": "Pusoy Dos"
+  },
+  {
+   "system": "Planchet Games",
+   "title": "Bourre"
+  },
+  {
+   "system": "Planchet Games",
+   "title": "Dropping Fruit"
+  },
+  {
+   "system": "Planchet Games",
+   "title": "Gem Match"
+  }
+ ],
+ "notes": "v7 Iron & Ice ARCADE tab: branched systems menu, Jupiter viewport, emulator launch. Sync > Download Update clicks, no typing.",
  "package": "com.planchet.singularity",
- "versionCode": 8,
- "versionName": "6.0"
+ "versionCode": 9,
+ "versionName": "7.0"
 }
