@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet4",
+ "apk_url": "https://is.gd/planchet5",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -11,8 +11,8 @@
    "url": "https://muse.ai/files/1338003529405033/1473847274735216/iatj5rqshx0keopst4zbazdy/planchet-welcome-v1.txt"
   }
  ],
- "notes": "Mutable manifest: future updates edit this file only. Sync > Download Update clicks.",
+ "notes": "v5 bundles modern CA roots (Android 5.1 TLS fix). Mutable manifest: future updates edit this file only. Sync > Download Update clicks.",
  "package": "com.planchet.singularity",
- "versionCode": 6,
- "versionName": "4.0"
+ "versionCode": 7,
+ "versionName": "5.0"
 }
