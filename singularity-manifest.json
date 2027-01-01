@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet21",
+ "apk_url": "https://is.gd/planchet22",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:08Z-v21",
+ "cache_bust": "2027-01-01T22:20Z-v22",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v21 PLANCHET TRICORDER camera/voice/star chart on v20 layout: HOLODECK CAMERA full-screen LCARS camera (front selfie, switch, zoom, exposure, flash, mirror, timer), custom backgrounds (Callisto cockpit/arcade/LCARS panels/starfield/picked image) in FRAME/INSET/CHROMA KEY modes, filters Normal/Mono/Sepia/Vivid/Ice/Sunset/Negative, saves Pictures/PlanchetTricorder; voice recorder mic WAV with level meter + playback Music/PlanchetTricorder; STAR CHART GPS + gyro/compass pointing, Sun/Moon/planets + 62 bright stars identified at reticle. All v20 functions preserved.",
+ "notes": "v22 PLANCHET TRICORDER voice control: hyperreal combadge button in header every screen (also Camera/Star Chart), tap listen, long-press wake mode COMPUTER/ARCH, commands open Conn/Holodeck/Arch/Arcade/Player/Pirates/Camera/Star Chart/Engineering/Comms/Bluetooth/Sync/Apps, battery/time/status/help spoken replies via system TTS calm female-leaning voice pitch/rate shaped. All v21 functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 23,
- "versionName": "21.0"
+ "versionCode": 24,
+ "versionName": "22.0"
 }
