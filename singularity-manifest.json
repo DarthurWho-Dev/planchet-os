@@ -1,5 +1,5 @@
 {
- "apk_url": "https://is.gd/planchet16",
+ "apk_url": "https://is.gd/planchet17",
  "app": "Planchet Singularity",
  "content": [
   {
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v16 LCARS integrated functional menu: panel segments are the buttons (Conn/Holodeck/Engineering/Comms/Bluetooth), no scroll, submenus from segments, immersive full screen, other stuff opens full screen like Android.",
+ "notes": "v17 LCARS animated function: sequential panel assembly, white-flash press + neighbour blink, active segment blink, boot subsystems online, LCARS chirps, System47 sequence cycling, header tap home. Conn/Holodeck/Engineering/Comms/Bluetooth.",
  "package": "com.planchet.singularity",
- "versionCode": 18,
- "versionName": "16.0"
+ "versionCode": 19,
+ "versionName": "17.0"
 }
