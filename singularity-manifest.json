@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet26b",
+ "apk_url": "https://is.gd/planchet27",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T22:51Z-v26-republish-syncfix",
+ "cache_bust": "2027-01-01T23:16Z-v27-ssl-sni-fix",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v26 warm Aria phrase bank replaces tinny live TTS: 177 pre-rendered Aria clips (speed 112, pitch -1.2st, lean-low EQ, compression) in assets/voice cover holodeck/arch, working, camera, star chart, all panel-ready replies, unable, help, wake, battery percent spliced 0-100 with charging status, time spliced, status report, sync update/download replies; monsieur/mon capitaine rotation preserved. Live system TTS only fallback for unrecorded text. Voice test sample retained. All v25 functions preserved. Republished after sync-failed report: fresh APK upload + is.gd shortlink, manifest cache-bust.",
+ "notes": "v27 SSL trust-anchor fix: SNI hostname restored on Conscrypt socket (wrapping factory on Android 5.1 could lose SNI, CDN edge presented default/incomplete chain, intermittent trust anchor not found on v25 sync); bundled CA set kept (120 roots, sandbox CA removed); manifest fetch retries once then falls back to jsDelivr and github.com mirrors on different cert chains. All v26 functions preserved (warm Aria phrase bank). APK hosted on Google Drive anyone-with-link via is.gd/planchet27, download hash verified.",
  "package": "com.planchet.singularity",
- "versionCode": 28,
- "versionName": "26.0"
+ "versionCode": 29,
+ "versionName": "27.0"
 }
