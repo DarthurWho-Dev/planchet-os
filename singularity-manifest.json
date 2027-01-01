@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet18b",
+ "apk_url": "https://is.gd/planchet19",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T21:46Z-v18-republish",
+ "cache_bust": "2027-01-01T21:52Z-v19",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v18 PLANCHET TRICORDER LCARS touch: max 4 large segments per column (3 Bluetooth/Comms), dead decorative pills removed, subnav self-duplicates removed, larger rows/apps/arcade, SET DEFAULT LAUNCHER (HOME settings) in Conn. Bluetooth centre readout: paired/scan names, 8BITDO NES30 PRO sorted first, bond/link/type/class/address diagnosis, HID gamepad connect, pairing instructions plain. Cache-bust republish 2027-01-01: device Sync saw cached v17/code19; raw now v18/code20.",
+ "notes": "v19 PLANCHET TRICORDER Apps fix: installed apps show real icon + name + package inside LCARS segments (v18 cells were text-only, no icons loaded, labels not showing), tap segment launches app full-screen, deduped launchable list with installed-package fallback, count/page readout. All v18 LCARS/Bluetooth/launcher functions preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 20,
- "versionName": "18.0"
+ "versionCode": 21,
+ "versionName": "19.0"
 }
