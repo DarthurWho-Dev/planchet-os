@@ -1,6 +1,6 @@
 {
- "apk_url": "https://is.gd/planchet17",
- "app": "Planchet Singularity",
+ "apk_url": "https://is.gd/planchet18b",
+ "app": "Planchet Tricorder",
  "content": [
   {
    "bytes": 265,
@@ -65,8 +65,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v17 LCARS animated function: sequential panel assembly, white-flash press + neighbour blink, active segment blink, boot subsystems online, LCARS chirps, System47 sequence cycling, header tap home. Conn/Holodeck/Engineering/Comms/Bluetooth.",
+ "notes": "v18 PLANCHET TRICORDER LCARS touch: max 4 large segments per column (3 Bluetooth/Comms), dead decorative pills removed, subnav self-duplicates removed, larger rows/apps/arcade, SET DEFAULT LAUNCHER (HOME settings) in Conn. Bluetooth centre readout: paired/scan names, 8BITDO NES30 PRO sorted first, bond/link/type/class/address diagnosis, HID gamepad connect, pairing instructions plain.",
  "package": "com.planchet.singularity",
- "versionCode": 19,
- "versionName": "17.0"
+ "versionCode": 20,
+ "versionName": "18.0"
 }
