@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet38",
+ "apk_url": "https://is.gd/planchet39",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T06:58Z-v38-arcade-crash-native-cores",
+ "cache_bust": "2027-01-02T07:38Z-v39-comms-camera-recorder-backgrounds",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v38 Arcade crash fix: RoboCop/FBNeo crash on Singularity diagnosed as libretro cores dlopen'ed from /sdcard/RetroArch/cores (FUSE/noexec sdcard). All 5 cores (fbneo, fceumm, flycast, snes9x, yabasanshiro) now ship as native libs lib/armeabi-v7a/lib<core>_libretro_android.so in the Tricorder APK; LIBRETRO points to Tricorder nativeLibraryDir (exec-allowed). APK/IME extras added, QUITFOCUS removed, video_threaded=false, RetroArch file logging to /sdcard/RetroArch/logs. v37 voice-cancel + button-flash fixes and v36 Saturn+arcade COPY ALL preserved. Device-unproven until Arthur syncs and taps ROBOCOP ARCADE.",
+ "notes": "v39 COMMS camera + separate voice recorder + background fix: CAMERA moved HOLODECK->COMMS, VOICE RECORDER is its own COMMS screen (big RECORD/STOP, elapsed, level meter, PLAY LAST, Music/PlanchetTricorder WAV), recorder controls removed from camera. Backgrounds were behind the opaque preview at 95/255 alpha with 10px margins (invisible); now full-alpha full-stage, preview shrinks in FRAME/INSET/CHROMA so background shows live around the selfie on the tap, direct NONE/COCKPIT/ARCADE/LCARS/STARFIELD/CUSTOM buttons with white selected state, plain preview callback for live composite. v38 native-library cores/RoboCop fix, COPY ALL, v37 voice-cancel preserved. Device-unproven until Arthur syncs and taps a background.",
  "package": "com.planchet.singularity",
- "versionCode": 40,
- "versionName": "38.0"
+ "versionCode": 41,
+ "versionName": "39.0"
 }
