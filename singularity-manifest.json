@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet39",
+ "apk_url": "https://is.gd/planchet40",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T07:38Z-v39-comms-camera-recorder-backgrounds",
+ "cache_bust": "2027-01-02T08:03Z-v40-nhl2000-ps1",
  "content": [
   {
    "bytes": 265,
@@ -64,10 +64,14 @@
   {
    "system": "Planchet Games",
    "title": "Gem Match"
+  },
+  {
+   "system": "PSX",
+   "title": "NHL 2000"
   }
  ],
- "notes": "v39 COMMS camera + separate voice recorder + background fix: CAMERA moved HOLODECK->COMMS, VOICE RECORDER is its own COMMS screen (big RECORD/STOP, elapsed, level meter, PLAY LAST, Music/PlanchetTricorder WAV), recorder controls removed from camera. Backgrounds were behind the opaque preview at 95/255 alpha with 10px margins (invisible); now full-alpha full-stage, preview shrinks in FRAME/INSET/CHROMA so background shows live around the selfie on the tap, direct NONE/COCKPIT/ARCADE/LCARS/STARFIELD/CUSTOM buttons with white selected state, plain preview callback for live composite. v38 native-library cores/RoboCop fix, COPY ALL, v37 voice-cancel preserved. Device-unproven until Arthur syncs and taps a background.",
+ "notes": "v40 NHL 2000 PS1 one-button: HOLODECK>ARCADE NHL 2000 tile, PCSX ReARMed core as native library, landscape locked, Start+Select exit, HLE BIOS. Disc never in APK/manifest/public host: first tap downloads Arthur-supplied zip directly from his own iCloud share, SHA-256 verified, unzips bin/cue, verifies disc, launches; later taps instant. Planchet-side boot/play proven with same core family (title/preview/gameplay frames). v39 COMMS camera/recorder/backgrounds, v38 native cores, COPY ALL, voice-cancel preserved. Device-unproven until Arthur syncs and taps NHL 2000.",
  "package": "com.planchet.singularity",
- "versionCode": 41,
- "versionName": "39.0"
+ "versionCode": 42,
+ "versionName": "40.0"
 }
