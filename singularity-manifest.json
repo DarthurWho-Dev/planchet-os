@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet29",
+ "apk_url": "https://is.gd/planchet30",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T00:43Z-v29-all-buttons-visible",
+ "cache_bust": "2027-01-02T00:58Z-v30-functional-lcars",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v29 all buttons visible: solid bright buttons everywhere, no black-bar hidden tabs, no custom-draw SegBtn",
+ "notes": "v30 functional LCARS OS: persistent frame, scrolling terminal ticker, sequential panel assembly, segment extend transitions, active blink, light chase, generated Callisto/Holodeck art insets, all buttons visible pressable",
  "package": "com.planchet.singularity",
- "versionCode": 31,
- "versionName": "29.0"
+ "versionCode": 32,
+ "versionName": "30.0"
 }
