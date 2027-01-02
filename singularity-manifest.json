@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet34b",
+ "apk_url": "https://is.gd/planchet35",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T05:00Z-v34-whimsical-camera",
+ "cache_bust": "2027-01-02T05:05Z-v35-arcade-robocop",
  "content": [
   {
    "bytes": 265,
@@ -43,11 +43,11 @@
   },
   {
    "system": "Arcade",
-   "title": "RoboCop (NES) \u2014 one-button"
+   "title": "RoboCop (Arcade) \u2014 one-button, copies from Anbernic on first tap"
   },
   {
    "system": "Arcade",
-   "title": "RoboCop 2 (NES) \u2014 one-button"
+   "title": "RoboCop 2 (Arcade) \u2014 one-button, copies from Anbernic on first tap"
   },
   {
    "system": "Arcade",
@@ -78,8 +78,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v34 whimsical camera: LIVE preview filters (PIXAR POP with face sparkles/rosy cheeks, CARTOON INK, THERMAL, RAINBOW, KALEIDOSCOPE, FUNHOUSE, PIXEL QUEST, NEON, MONO NOIR) visible before capture and baked into saved selfie; backgrounds now composite LIVE in preview (FRAME/INSET/CHROMA KEY) instead of hiding behind opaque preview. Big filter/background label on stage. v33 one-button Arcade preserved.",
+ "notes": "v35 arcade RoboCop: ROBOCOP (ARCADE) + ROBOCOP 2 (ARCADE) tiles with bundled FBNeo core (Anbernic RetroArch+FBNeo setup mirrored, fbneo-allow-patched-romsets enabled, landscape locked, Start+Select exit). ROMs are not in the APK or any public host: first tap copies the exact arcade file device-to-device over home Wi-Fi from the Anbernic (Planchet OS v101 LAN server, port 8767) and verifies SHA-256 before launching; later taps launch instantly. NES copies demoted below, Sunset Riders SNES + SETUP EMULATOR kept. v34 whimsical camera preserved untouched.",
  "package": "com.planchet.singularity",
- "versionCode": 36,
- "versionName": "34.0"
+ "versionCode": 37,
+ "versionName": "35.0"
 }
