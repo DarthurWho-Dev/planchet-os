@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet32",
+ "apk_url": "https://is.gd/planchet33",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T02:14Z-v32-dense-lcars",
+ "cache_bust": "2027-01-02T04:54Z-v33-onebutton-arcade",
  "content": [
   {
    "bytes": 265,
@@ -10,6 +10,14 @@
    "title": "Welcome \u2014 content sync test",
    "type": "text",
    "url": "https://muse.ai/files/1338003529405033/1473847274735216/iatj5rqshx0keopst4zbazdy/planchet-welcome-v1.txt"
+  },
+  {
+   "bytes": 183797621,
+   "name": "RetroArch_ra32-1.22.2.apk",
+   "sha256": "9e964f53089a302401a6d5b1451d7ce5539f39b85eb0a305d8d77e6edcbf803f",
+   "title": "RetroArch 1.22.2 (32-bit) \u2014 one-button Arcade emulator, landscape locked",
+   "type": "apk",
+   "url": "https://buildbot.libretro.com/stable/1.22.2/android/RetroArch_ra32.apk"
   }
  ],
  "games": [
@@ -35,11 +43,15 @@
   },
   {
    "system": "Arcade",
-   "title": "RoboCop"
+   "title": "RoboCop (NES) \u2014 one-button"
   },
   {
    "system": "Arcade",
-   "title": "RoboCop 2"
+   "title": "RoboCop 2 (NES) \u2014 one-button"
+  },
+  {
+   "system": "Arcade",
+   "title": "Sunset Riders (SNES) \u2014 one-button"
   },
   {
    "system": "Arcade",
@@ -66,8 +78,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v32 dense LCARS per supplied photos (Scan Analysis 03876 / Holodeck Programming / Food Service / System 47): three dense left columns, waveform bracket, coded pill stacks, tall tan/lavender columns, number cascades, thin segmented bars, nested elbow centre display, diagonal scan lattice, bottom segmented bar, orange-dominant palette; all destination buttons large solid bright visible pressable",
+ "notes": "v33 one-button Arcade: ROBOCOP (NES), ROBOCOP 2 (NES), SUNSET RIDERS (SNES) tiles at top of Arcade launch directly in RetroArch ra32 (landscape locked, no rotation, no phone touch overlay, no emulator interface; exit Start+Select back to Tricorder). Console copies already on device; arcade MAME zips not present. SETUP EMULATOR downloads RetroArch 1.22.2 ra32 from official libretro buildbot (SHA-256 checked), one Install tap; FCEUmm+Snes9x cores and landscape retroarch.cfg bundled in Tricorder. v32 dense LCARS preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 34,
- "versionName": "32.0"
+ "versionCode": 35,
+ "versionName": "33.0"
 }
