@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet36",
+ "apk_url": "https://is.gd/planchet37",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T05:11Z-v36-saturn-arcade-all",
+ "cache_bust": "2027-01-02T06:23Z-v37-voice-cancel-button-flash",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v36 every Saturn + arcade game: COPY ALL SATURN + ARCADE (5.4 GB, 43 files, Range resume, SHA-256) copies device-to-device over home Wi-Fi from the Anbernic (Planchet OS v101 LAN server port 8767, allowlist) -- never in the APK or any public host. Tiles: 12 FBNeo arcade, CvS2 + Star Wars Trilogy (Flycast core bundled), Saga 1-4 / Shining Force III Sc1-3 / Policenauts 1-3 (YabaSanshiro core bundled, BIOS copies via LAN). NHL 2K2/Hitz excluded (deleted Dec 31); NHL Open Ice included. Landscape locked, Start+Select exit. Device-unproven: Saturn/Flycast speed on RK3288.",
+ "notes": "v37 voice listening loop cancel fix (cancel clears wake mode, stale recognizer callbacks ignored, 10s/12s hard timeout, Back/tap cancels, no background listening) + Arcade/Player button flash fix (steady active tab no blink, stable button colours per screen, buttons no slide/scale-in, focus ring not white flash, no default-focused segment, no neighbour blink). v36 Saturn+arcade COPY ALL preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 38,
- "versionName": "36.0"
+ "versionCode": 39,
+ "versionName": "37.0"
 }
