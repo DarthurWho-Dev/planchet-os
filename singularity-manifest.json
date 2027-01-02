@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet40",
+ "apk_url": "https://is.gd/planchet41",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T08:03Z-v40-nhl2000-ps1",
+ "cache_bust": "2027-01-02T08:23Z-v41-starwars-flycast-cleanup-sunset-arcade",
  "content": [
   {
    "bytes": 265,
@@ -70,8 +70,8 @@
    "title": "NHL 2000"
   }
  ],
- "notes": "v40 NHL 2000 PS1 one-button: HOLODECK>ARCADE NHL 2000 tile, PCSX ReARMed core as native library, landscape locked, Start+Select exit, HLE BIOS. Disc never in APK/manifest/public host: first tap downloads Arthur-supplied zip directly from his own iCloud share, SHA-256 verified, unzips bin/cue, verifies disc, launches; later taps instant. Planchet-side boot/play proven with same core family (title/preview/gameplay frames). v39 COMMS camera/recorder/backgrounds, v38 native cores, COPY ALL, voice-cancel preserved. Device-unproven until Arthur syncs and taps NHL 2000.",
+ "notes": "v41 Star Wars Trilogy Flycast fix + emulator cleanup + Sunset Riders ARCADE: Dreamcast shelf titles no longer open the installed reicast phone emulator (that was the crash route); shelf/featured tiles launch one-button RetroArch tiles only, emulators list is RetroArch-only, launchEmulator never opens a phone emulator. Featured STAR WARS TRILOGY tile (row 2) uses bundled Flycast core, HLE BIOS, native 640x480, threaded, Arc-D Flycast remap (D-pad to left analog) written to remaps/Flycast/swta_dc_v1.0.2.rmp; game file is the COPY ALL LAN copy at /sdcard/RetroArch/roms/dc/swta_dc_v1.0.2.chd, re-copied/SHA-verified from Anbernic LAN if missing or size-mismatched. No ROM in APK/manifest/public host. SUNSET RIDERS featured tile is now the ARCADE FBNeo version (ssriders.zip via LAN), SNES tile/Snes9x fallback removed. ENGINEERING duplicate ARCADE segment replaced by EMULATOR CLEANUP: big UNINSTALL buttons (Android confirms each, no silent uninstall) for Happy Chick, Multi Emulator, CoolGenesis, PS1 Emulator/ePSXe, FreeNES, Saturn.emu Free, 2600.emu, reicast, M64Plus FZ, optional Snes9x EX+; RetroArch marked KEEP, not uninstallable; installed state refreshes on resume. v40 NHL 2000, v39 COMMS camera/recorder, COPY ALL, voice, LCARS preserved. Device-unproven until Arthur syncs, taps STAR WARS TRILOGY / SUNSET RIDERS ARCADE, and uses EMULATOR CLEANUP.",
  "package": "com.planchet.singularity",
- "versionCode": 42,
- "versionName": "40.0"
+ "versionCode": 43,
+ "versionName": "41.0"
 }
