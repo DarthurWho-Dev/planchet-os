@@ -1,9 +1,9 @@
 {
- "apk_bytes": 30018261,
- "apk_sha256": "2d31916bc92986e5cdc0e4abb011f7e87bae2fc0cb755d6ce63e3b8083f0ca25",
- "apk_url": "https://is.gd/planchet42",
+ "apk_bytes": 48032640,
+ "apk_sha256": "2edbe8545f91c06e4bcee2b459e1677eb127a40c05e574c17f9ba9ebfb274668",
+ "apk_url": "https://is.gd/planchet43",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T09:38Z-v42-cleanup-fit",
+ "cache_bust": "2027-01-02T11:19Z-v43-jeanne-psp",
  "content": [
   {
    "bytes": 265,
@@ -70,10 +70,14 @@
   {
    "system": "PSX",
    "title": "NHL 2000"
+  },
+  {
+   "system": "PSP",
+   "title": "Jeanne d'Arc"
   }
  ],
- "notes": "v42 emulator cleanup fits one screen: ENGINEERING EMULATOR CLEANUP rebuilt as weight-distributed rows, all 11 entries visible incl M64Plus FZ and Snes9x EX+ bottom rows, no scroll. Preserved v41 Star Wars Flycast, Sunset Riders ARCADE, v40 NHL 2000, v39 COMMS camera/recorder, COPY ALL, voice, LCARS. Device-unproven until Arthur syncs/installs and opens ENGINEERING EMULATOR CLEANUP.",
+ "notes": "v43 Jeanne d'Arc PSP featured tile in HOLODECK ARCADE (PPSSPP libretro core armeabi-v7a as native library + PPSSPP system assets; landscape locked, no overlay, Start+Select exit). First tap copies the ISO from the Anbernic over LAN if served, else downloads Arthur's own iCloud RAR and unpacks in-app (junrar), SHA-256 verified; disc never in APK/manifest/public host. Preserved v42 cleanup fit, v41 Star Wars Flycast/Sunset arcade, v40 NHL 2000, COMMS camera/recorder, 177 clips. Device-unproven until Arthur syncs/installs and taps JEANNE D'ARC.",
  "package": "com.planchet.singularity",
- "versionCode": 44,
- "versionName": "42.0"
+ "versionCode": 45,
+ "versionName": "43.0"
 }
