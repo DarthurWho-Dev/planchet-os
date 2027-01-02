@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet27b",
+ "apk_url": "https://is.gd/planchet28",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-01T23:31Z-v27-hosting-fix",
+ "cache_bust": "2027-01-01T23:44Z-v28-apps-visible",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v27 hosting fix: Drive internal error replaced with Muse storage via is.gd/planchet27b",
+ "notes": "v28 Apps icons/words visible, invisible duplicate buttons removed",
  "package": "com.planchet.singularity",
- "versionCode": 29,
- "versionName": "27.0"
+ "versionCode": 30,
+ "versionName": "28.0"
 }
