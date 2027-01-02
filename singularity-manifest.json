@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet33",
+ "apk_url": "https://is.gd/planchet34b",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T04:54Z-v33-onebutton-arcade",
+ "cache_bust": "2027-01-02T05:00Z-v34-whimsical-camera",
  "content": [
   {
    "bytes": 265,
@@ -78,8 +78,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v33 one-button Arcade: ROBOCOP (NES), ROBOCOP 2 (NES), SUNSET RIDERS (SNES) tiles at top of Arcade launch directly in RetroArch ra32 (landscape locked, no rotation, no phone touch overlay, no emulator interface; exit Start+Select back to Tricorder). Console copies already on device; arcade MAME zips not present. SETUP EMULATOR downloads RetroArch 1.22.2 ra32 from official libretro buildbot (SHA-256 checked), one Install tap; FCEUmm+Snes9x cores and landscape retroarch.cfg bundled in Tricorder. v32 dense LCARS preserved.",
+ "notes": "v34 whimsical camera: LIVE preview filters (PIXAR POP with face sparkles/rosy cheeks, CARTOON INK, THERMAL, RAINBOW, KALEIDOSCOPE, FUNHOUSE, PIXEL QUEST, NEON, MONO NOIR) visible before capture and baked into saved selfie; backgrounds now composite LIVE in preview (FRAME/INSET/CHROMA KEY) instead of hiding behind opaque preview. Big filter/background label on stage. v33 one-button Arcade preserved.",
  "package": "com.planchet.singularity",
- "versionCode": 35,
- "versionName": "33.0"
+ "versionCode": 36,
+ "versionName": "34.0"
 }
