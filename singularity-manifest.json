@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet31",
+ "apk_url": "https://is.gd/planchet32",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T02:08Z-v31-lcars-elbows",
+ "cache_bust": "2027-01-02T02:14Z-v32-dense-lcars",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v31 LCARS elbows restored per GIF refs (Scan Analysis 29728 / Long Range 8483 / Tactical 081588): left coded rail turning into top/bottom bars, pill segments with codes, elbow card frames, all buttons solid bright visible pressable",
+ "notes": "v32 dense LCARS per supplied photos (Scan Analysis 03876 / Holodeck Programming / Food Service / System 47): three dense left columns, waveform bracket, coded pill stacks, tall tan/lavender columns, number cascades, thin segmented bars, nested elbow centre display, diagonal scan lattice, bottom segmented bar, orange-dominant palette; all destination buttons large solid bright visible pressable",
  "package": "com.planchet.singularity",
- "versionCode": 33,
- "versionName": "31.0"
+ "versionCode": 34,
+ "versionName": "32.0"
 }
