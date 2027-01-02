@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet37",
+ "apk_url": "https://is.gd/planchet38",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T06:23Z-v37-voice-cancel-button-flash",
+ "cache_bust": "2027-01-02T06:58Z-v38-arcade-crash-native-cores",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v37 voice listening loop cancel fix (cancel clears wake mode, stale recognizer callbacks ignored, 10s/12s hard timeout, Back/tap cancels, no background listening) + Arcade/Player button flash fix (steady active tab no blink, stable button colours per screen, buttons no slide/scale-in, focus ring not white flash, no default-focused segment, no neighbour blink). v36 Saturn+arcade COPY ALL preserved.",
+ "notes": "v38 Arcade crash fix: RoboCop/FBNeo crash on Singularity diagnosed as libretro cores dlopen'ed from /sdcard/RetroArch/cores (FUSE/noexec sdcard). All 5 cores (fbneo, fceumm, flycast, snes9x, yabasanshiro) now ship as native libs lib/armeabi-v7a/lib<core>_libretro_android.so in the Tricorder APK; LIBRETRO points to Tricorder nativeLibraryDir (exec-allowed). APK/IME extras added, QUITFOCUS removed, video_threaded=false, RetroArch file logging to /sdcard/RetroArch/logs. v37 voice-cancel + button-flash fixes and v36 Saturn+arcade COPY ALL preserved. Device-unproven until Arthur syncs and taps ROBOCOP ARCADE.",
  "package": "com.planchet.singularity",
- "versionCode": 39,
- "versionName": "37.0"
+ "versionCode": 40,
+ "versionName": "38.0"
 }
