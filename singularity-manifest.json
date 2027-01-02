@@ -1,7 +1,7 @@
 {
- "apk_url": "https://is.gd/planchet30",
+ "apk_url": "https://is.gd/planchet31",
  "app": "Planchet Tricorder",
- "cache_bust": "2027-01-02T00:58Z-v30-functional-lcars",
+ "cache_bust": "2027-01-02T02:08Z-v31-lcars-elbows",
  "content": [
   {
    "bytes": 265,
@@ -66,8 +66,8 @@
    "title": "Gem Match"
   }
  ],
- "notes": "v30 functional LCARS OS: persistent frame, scrolling terminal ticker, sequential panel assembly, segment extend transitions, active blink, light chase, generated Callisto/Holodeck art insets, all buttons visible pressable",
+ "notes": "v31 LCARS elbows restored per GIF refs (Scan Analysis 29728 / Long Range 8483 / Tactical 081588): left coded rail turning into top/bottom bars, pill segments with codes, elbow card frames, all buttons solid bright visible pressable",
  "package": "com.planchet.singularity",
- "versionCode": 32,
- "versionName": "30.0"
+ "versionCode": 33,
+ "versionName": "31.0"
 }
